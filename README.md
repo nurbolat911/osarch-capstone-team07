@@ -26,3 +26,4 @@ Shanyrak Accounting is an office of 12 people: 8 accountants, 2 auditors, 1 offi
 | docs/decisions.md | ChatGPT | Drafting and structuring decision entries |
 | BUILD-LOG.md | ChatGPT | Organizing the weekly build log |
 | evidence/m1-ping-win-to-linux.png, evidence/m1-ping-linux-to-win.png | Claude (Anthropic) | Small help: it suggested how to write the firewall rule (New-NetFirewallRule). Temirlan set up the Windows node himself, ran every command, checked the output and took the screenshots. |
+| docs/architecture.md, the empty folders docs/, scripts/, runbooks/, evidence/ | Claude (Anthropic) | Help with the structure and the first draft: it explained the task, created the empty folders and drafted the text and the diagram. Nurbolat checked the addresses against his own machines, edited the text and committed it. The ping checks in evidence/ were run by Nurbolat himself. |
