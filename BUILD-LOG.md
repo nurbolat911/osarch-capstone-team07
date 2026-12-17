@@ -18,6 +18,7 @@
 - Created the repository and the folders (docs, scripts, runbooks, evidence).
 - Started the Linux and Windows virtual machines in one NAT Network and checked that they ping each other. The results are in evidence/.
 - Wrote docs/architecture.md with the network diagram.
+- Installed Ubuntu Server 24.04 in a new virtual machine, connected it to the Windows node in the same NAT Network and redid the ping evidence on it.
 
 ### Temirlan Bostan
 

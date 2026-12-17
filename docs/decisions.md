@@ -18,7 +18,7 @@
 
 - **Considered:** Samba, cloud storage, and separate local storage on each workstation.
 
-- **Chose:** Samba on the Debian Linux server, using `/srv/accounting` as the shared folder.
+- **Chose:** Samba on the Ubuntu Linux server, using `/srv/accounting` as the shared folder.
 
 - **Why:** Windows users can access the same files through a network drive. Centralized storage makes access management and backups easier.
 
@@ -42,6 +42,19 @@
 
 - **Status:** Planned.
 
+
+
+## Decision 003 — One Linux system for the whole team
+
+- **Considered:** Debian 13, Ubuntu Server 24.04.
+
+- **Chose:** Ubuntu Server 24.04 LTS on the Linux node.
+
+- **Why:** two of us already have Ubuntu from Lab 1, so only one person had to install it again. All documents and scripts are now written and tested for one system.
+
+- **Cost:** about two hours to install it in a new virtual machine on one laptop, because the first start froze, and to redo the ping evidence.
+
+- **Status:** Done.
 
 
 ## Conclusion

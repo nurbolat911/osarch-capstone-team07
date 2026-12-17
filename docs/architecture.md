@@ -8,17 +8,17 @@ Right now the 1C database is on one accountant's desktop. If that computer break
 ## Machines
 | Node | System | Address | What it does |
 |------|--------|---------|--------------|
-| Linux node | Debian 13 | 10.0.2.3 | file server with a Samba share /srv/accounting and a second disk /backup |
-| Windows node | Windows 11 | 10.0.2.4 | accountant desk, opens the share \\10.0.2.3\accounting |
+| Linux node | Ubuntu Server 24.04 | 10.0.2.5 | file server with a Samba share /srv/accounting and a second disk /backup |
+| Windows node | Windows 11 | 10.0.2.4 | accountant desk, opens the share \\10.0.2.5\accounting |
 
 ## Network
-Both nodes are virtual machines in VirtualBox 7.1 on one laptop. They are in one NAT Network, 10.0.2.0/24, so they can reach each other and the internet, but nothing outside the laptop can reach them. To connect to Debian from the laptop with SSH we use a port forward from 127.0.0.1:2222 to 10.0.2.3:22.
+Both nodes are virtual machines in VirtualBox 7.1 on one laptop. They are in one NAT Network, 10.0.2.0/24, so they can reach each other and the internet, but nothing outside the laptop can reach them. To connect to Ubuntu from the laptop with SSH we use a port forward from 127.0.0.1:2223 to 10.0.2.5:22.
 
 ```mermaid
 flowchart LR
   subgraph Host[Laptop with VirtualBox 7.1]
     subgraph NAT[NAT Network 10.0.2.0/24]
-      subgraph L[Linux node 10.0.2.3]
+      subgraph L[Linux node 10.0.2.5]
         S[Samba share /srv/accounting]
         B[(Second disk /backup)]
       end
