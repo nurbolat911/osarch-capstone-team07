@@ -36,5 +36,5 @@ The database goes into one shared folder on the Linux node, so every desk opens 
 The two nodes reach each other. The results are in evidence/ping-linux-to-windows.txt and evidence/ping-windows-to-linux.txt. In both files 4 packets were sent and 4 came back, with 0% loss.
 
 ## Not done yet
-The Samba share, the second disk, the backup job, and the onboarding and inventory scripts. We will do them in the next milestones.
+The Samba share, the second disk and the backup job. We will do them in the next milestones.
 
