@@ -90,7 +90,11 @@ An additional weekly backup will be stored on an external drive in a separate lo
 
 \- Week 2 build log updated.
 
-\- Windows script verification and combined inventory testing are pending confirmation.
+\- Windows scripts tested on Temirlan's Windows 11 VM in local mode (evidence/m2-windows-scripts-temirlan.png).
+
+
+
+\- Combined inventory testing is pending confirmation.
 
 
 
@@ -172,5 +176,7 @@ Detailed specifications, store links and budget limitations are available in doc
 
 | scripts/onboard.sh, scripts/inventory.sh | Claude (Anthropic) | Claude explained the task and wrote the scripts. Nurbolat ran and tested them on both VMs and understands how they work. |
 
-| scripts/onboard.ps1, scripts/inventory.ps1 | Claude (Anthropic) | Claude explained the task and wrote the scripts. Nurbolat tested them across both VMs. |
+| scripts/onboard.ps1, scripts/inventory.ps1 | Claude (Anthropic) | Claude explained the task and wrote the scripts. Nurbolat tested them across both VMs. Temirlan ran them on his own Windows 11 VM with -LocalOnly, ran onboard.ps1 twice to check that the second run changes nothing, and checked the inventory row. He did not change the code. |
+
+| evidence/m2-windows-scripts-temirlan.png, evidence/m2-windows-scripts-temirlan.txt, Temirlan's Week 2 entry in BUILD-LOG.md | Claude (Anthropic) | Claude hid the temporary password in the screenshot, copied the output into the text file and drafted the log entry. Temirlan ran the commands and took the screenshot. |
 

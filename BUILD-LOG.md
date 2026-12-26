@@ -36,7 +36,23 @@
 
 
 
-\- Week 2 progress is pending confirmation.
+\- Reinstalled Windows 11 Pro on his Windows VM after its local password expired.
+
+
+
+\- Ran onboard.ps1 with -LocalOnly: it created the group, the user and the folder.
+
+
+
+\- Ran onboard.ps1 a second time: it reported that the user already exists and changed nothing.
+
+
+
+\- Ran inventory.ps1 with -LocalOnly: it printed the row for WIN-BOSTAN.
+
+
+
+\- Added the Windows scripts and the test evidence to the repository.
 
 
 
