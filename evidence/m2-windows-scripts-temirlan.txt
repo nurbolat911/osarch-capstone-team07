@@ -1,0 +1,12 @@
+PS C:\capstone\scripts> .\onboard.ps1 -Username testuser -Role accountant -LocalOnly
+windows: group accountants created
+windows: user testuser created, temporary password: [hidden]
+windows: testuser added to Users
+windows: testuser added to accountants
+windows: folder C:\Staff\testuser created
+done: testuser (accountant)
+PS C:\capstone\scripts> .\onboard.ps1 -Username testuser -Role accountant -LocalOnly
+windows: user testuser already exists
+done: testuser (accountant)
+PS C:\capstone\scripts> .\inventory.ps1 -LocalOnly
+"WIN-BOSTAN","Microsoft Windows 11 Pro","11th Gen Intel(R) Core(TM) i5-11400H @ 2.70GHz","2","2.0","80.0"
