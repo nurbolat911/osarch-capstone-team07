@@ -34,7 +34,7 @@
 - **Chose:** SSH for communication between Ubuntu Server and Windows 11.
 - **Why:** SSH allows us to run commands remotely and manage both nodes without switching between virtual machines.
 - **Cost:** SSH requires additional configuration, authentication and firewall rules.
-- **Status:** Planned, pending testing.
+- **Status:** Done. Tested in both directions on 24 December (evidence/).
 
 ## Decision 005 — Group-based access permissions
 
