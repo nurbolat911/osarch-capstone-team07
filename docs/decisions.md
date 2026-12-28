@@ -50,7 +50,7 @@
 - **Chose:** Make an additional backup copy once a week on an external drive and store it in a different location.
 - **Why:** If the server is damaged or stolen, the company can still recover its data from the external backup.
 - **Cost:** The company needs an additional external drive. Someone must regularly create and verify the weekly backup.
-- **Status:** Planned.
+- **Status:** Done.
 
 ## Conclusion
 
